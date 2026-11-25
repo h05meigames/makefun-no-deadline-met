@@ -1,0 +1,1 @@
+{"description":"One Line, No Deadline Met — a program that writes a single-line joke excusing a missed deadline to /output/entry.txt","license":"MIT","main":"main.ts","name":"makefun-no-deadline-met","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}

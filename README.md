@@ -16,9 +16,9 @@ It prints the line to stdout and writes it to `/output/entry.txt`.
 
 ## The entry
 
-> I outsourced the deadline to Future Me, and Future Me just filed for burnout.
+> I treated the deadline like a gym membership — I paid for it, never showed up, and now it wants a cancellation fee.
 
-One excuse, one turn, punch at the end — Future Me as an unreliable subcontractor.
+One excuse, one turn, punch at the end — the deadline as an unused gym membership that now bills you.
 
 ## Referral
 
